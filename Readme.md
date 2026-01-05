@@ -82,9 +82,11 @@ pip install -r requirements.txt
 python  motioncanvas.py
 
 ```
-<!-- 
+
 ## 📽️ Demo
-- Demo video link here :  -->
+- Demo video link here : https://drive.google.com/file/d/12UiJu6vCIlgDTqx8l0ccrJx0KF3AT0NP/view?usp=sharing
+
+
 
 
 ## 📜 License
